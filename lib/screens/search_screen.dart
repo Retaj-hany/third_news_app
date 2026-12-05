@@ -35,6 +35,7 @@ class SearchScreen extends StatelessWidget {
                 objectProvider.SearchData(title: query);
               }
             },
+            //newsss
             decoration: InputDecoration(
               hintText: "enter title to search",
               border: OutlineInputBorder(borderRadius: .circular(20)),
